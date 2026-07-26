@@ -1,0 +1,82 @@
+:root {
+  --bg-900: #03080a;
+  --bg-800: #061015;
+  --bg-700: #0a1a22;
+  --bg-600: #0f2430;
+  --surface: rgba(12, 28, 36, 0.72);
+  --surface-2: rgba(16, 36, 46, 0.85);
+  --border: rgba(52, 211, 153, 0.18);
+  --border-strong: rgba(52, 211, 153, 0.35);
+  --emerald-50: #ecfdf5;
+  --emerald-300: #6ee7b7;
+  --emerald-400: #34d399;
+  --emerald-500: #10b981;
+  --emerald-600: #059669;
+  --blue-300: #7dd3fc;
+  --blue-400: #38bdf8;
+  --blue-500: #0ea5e9;
+  --blue-600: #0284c7;
+  --silver-100: #e6f0f5;
+  --silver-300: #a7c0cc;
+  --silver-400: #7a93a1;
+  --silver-500: #5a7280;
+  --warn: #fbbf24;
+  --error: #f87171;
+  --text: #e6f0f5;
+  --text-dim: #9ab3bf;
+  --text-faint: #5a7280;
+  --font-sans: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --shadow-glow: 0 0 40px rgba(16, 185, 129, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  background: var(--bg-900);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 15% -10%, rgba(14, 165, 233, 0.10), transparent 60%),
+    radial-gradient(1000px 700px at 90% 10%, rgba(16, 185, 129, 0.10), transparent 55%),
+    radial-gradient(800px 800px at 50% 110%, rgba(2, 132, 199, 0.08), transparent 60%),
+    var(--bg-900);
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(52, 211, 153, 0.2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(52, 211, 153, 0.4); }
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  70% { transform: scale(2.2); opacity: 0; }
+  100% { opacity: 0; }
+}
+@keyframes float-up {
+  0% { transform: translateY(20px); opacity: 0; }
+  50% { opacity: 0.5; }
+  100% { transform: translateY(-60px); opacity: 0; }
+}
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(2000%); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes drift {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(8px, -12px); }
+}
